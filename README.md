@@ -1,2 +1,2 @@
-# G-nl-k_Projem-
+# Günlük Projem
 Benim prjem günlük projemizin yeni görselli ve daha renkli bir hali olucaktır.
